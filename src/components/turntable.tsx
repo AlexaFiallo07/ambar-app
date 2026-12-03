@@ -94,7 +94,7 @@ export default function Turntable({
     roarTimer.current = setTimeout(() => setRoar(false), 750);
   };
 
-  const pan = useRef(
+  const [pan] = useState(() =>
     PanResponder.create({
       onStartShouldSetPanResponder: () => true,
       onMoveShouldSetPanResponder: (_, gesture) => Math.abs(gesture.dx) > 3,
@@ -119,7 +119,7 @@ export default function Turntable({
       },
       onPanResponderTerminate: () => setPlaying(true),
     }),
-  ).current;
+  );
 
   return (
     <View style={styles.wrap} {...pan.panHandlers}>

@@ -40,7 +40,6 @@ const ARENA_H = 320;
 const GROUND = 46;
 const RAPTOR_X = 46;
 const RAPTOR_W = 54;
-const RAPTOR_H = 42;
 const GRAVITY = 2400;
 const JUMP = -790;
 const BASE_SPEED = 250;

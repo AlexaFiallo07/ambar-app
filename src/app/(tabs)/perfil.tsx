@@ -20,7 +20,7 @@ import { SPECIMENS, unlockedCount } from '@/data/specimens';
 import { useProgress } from '@/store/progress';
 import { C, F, S } from '@/theme';
 
-const WEB_URL = 'https://ambar-web.vercel.app';
+const WEB_URL = 'https://ambar-web-omega.vercel.app';
 const REPO_URL = 'https://github.com/AlexaFiallo07/ambar-app';
 
 export default function PerfilScreen() {
@@ -148,7 +148,7 @@ export default function PerfilScreen() {
           <View style={styles.links}>
             <LinkRow
               label="Abrir la web del museo"
-              value="ambar-web.vercel.app"
+              value={WEB_URL.replace(/^https?:\/\//, '')}
               url={WEB_URL}
             />
             <LinkRow
